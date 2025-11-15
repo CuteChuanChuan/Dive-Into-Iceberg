@@ -1,0 +1,72 @@
+# Scala & SBT
+*.class
+*.log
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+metals.sbt
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Spark
+derby.log
+derby.db/
+metastore_db/
+spark-warehouse/
+
+# Iceberg
+warehouse/
+
+# Profiling results (too large for git)
+profiling-results/*.html
+*.jfr
+
+# Keep markdown documentation
+!profiling-results/*.md
+
+# Async-profiler (local tool)
+async-profiler-*/
+
+# Temporary files
+*.swp
+*.swo
+*~
+.cache/
+
+# Build artifacts
+*.jar
+!project/*.jar
+
+# Test outputs
+test-output/
+*.csv
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
